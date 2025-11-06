@@ -1,0 +1,72 @@
+﻿# ============================================
+#  .NET / C# / Entity Framework Git Ignore
+# ============================================
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rtifacts/
+[Bb]uild/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Entity Framework Migrations (auto-generated binaries)
+Migrations/bin/
+Migrations/obj/
+
+# Database files
+*.mdf
+*.ldf
+*.dbmdl
+
+# Publish profiles and secrets
+*.pubxml
+*.publishsettings
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Cache and temp files
+*.cache
+*.log
+*.tmp
+*.bak
+*.old
+
+# Resharper / Rider / Code analysis
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# System-specific files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# User-specific VSCode settings
+.vscode/
+*.code-workspace
+
+# IIS / Web-related
+*.vspscc
+*.vssscc
+*.dbproj.schemaview
+*.webtest
+_TestResults/
